@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-label="Concept illustration of hand-gesture volume control">
+  <rect width="880" height="420" rx="24" fill="#0f172a"/>
+  <text x="440" y="52" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#f8fafc">Hand-Gesture Volume Control</text>
+  <text x="440" y="84" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#94a3b8">Concept illustration — not a screenshot</text>
+  <!-- webcam frame -->
+  <rect x="70" y="120" width="460" height="250" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <text x="95" y="152" font-family="sans-serif" font-size="15" fill="#7dd3fc">Webcam feed (640×480)</text>
+  <!-- hand landmarks schematic -->
+  <g stroke="#e879f9" stroke-width="4" stroke-linecap="round">
+    <line x1="220" y1="300" x2="270" y2="215"/>
+    <line x1="270" y1="215" x2="330" y2="190"/>
+    <line x1="300" y1="320" x2="345" y2="245"/>
+  </g>
+  <circle cx="270" cy="215" r="13" fill="#e879f9"/>
+  <circle cx="345" cy="245" r="13" fill="#e879f9"/>
+  <line x1="270" y1="215" x2="345" y2="245" stroke="#f0abfc" stroke-width="3" stroke-dasharray="7 6"/>
+  <text x="205" y="195" font-family="sans-serif" font-size="14" fill="#f0abfc">thumb tip</text>
+  <text x="355" y="240" font-family="sans-serif" font-size="14" fill="#f0abfc">index tip</text>
+  <text x="300" y="345" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#cbd5e1">pinch distance → volume</text>
+  <!-- volume bar -->
+  <rect x="640" y="150" width="55" height="200" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="640" y="210" width="55" height="140" fill="#38bdf8"/>
+  <text x="667" y="385" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#e2e8f0">76 %</text>
+  <text x="770" y="235" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#94a3b8">Windows</text>
+  <text x="770" y="258" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#94a3b8">system volume</text>
+  <text x="770" y="281" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#94a3b8">(pycaw)</text>
+</svg>
