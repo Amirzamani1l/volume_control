@@ -1,5 +1,14 @@
-opencv-python
-numpy
-mediapipe
-pycaw
-comtypes
+# Pinned where newer releases break this project:
+# - Current mediapipe releases no longer ship the legacy `mp.solutions`
+#   API used here; 0.10.13 is a known-good version with wheels for
+#   Python 3.9-3.12 (3.10 or 3.11 recommended).
+# - mediapipe 0.10.13 needs numpy 1.x and protobuf 4.x.
+# - opencv-python >= 4.12 requires numpy 2.x, which conflicts with the above.
+opencv-python<4.12
+numpy==1.26.4
+mediapipe==0.10.13
+protobuf==4.25.3
+# Windows audio backend; the markers keep `pip install` from failing on
+# Linux/macOS (where the app itself cannot control volume anyway).
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"

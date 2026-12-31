@@ -5,26 +5,39 @@ questions, and pull requests are all welcome.
 
 ## Getting set up
 
-You need Windows (the volume backend uses pycaw/comtypes), Python 3.x, and a
-webcam.
+To run the app you need Windows (the volume backend uses
+pycaw/comtypes), Python 3.10/3.11, and a webcam:
 
 ```bash
 git clone https://github.com/Amirzamani1l/volume_control.git
 cd volume_control
+python -m venv venv
+.\venv\Scripts\activate        # Windows PowerShell
 pip install -r requirements.txt
 python volume_control.py
 ```
 
 Hold one hand up to the webcam and pinch your thumb and index finger
-together or apart to change the volume. Press `Ctrl+C` in the terminal to
-stop — there is no quit key yet.
+together or apart to change the volume. Press `q` or `Esc` in the
+preview window to quit.
+
+## Tests
+
+The pinch→volume mapping in `volume_mapping.py` is pure Python with no
+third-party dependencies, so its tests run on any OS, no webcam needed:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Please run them before opening a pull request. If you change mapping
+behaviour, add or update a test.
 
 ## Ideas that would help
 
-- A quit key (e.g. `q`) and clean camera release on exit
-- Volume smoothing so the level doesn't jitter in poor lighting
 - A Linux/macOS volume backend behind the same interface
-- Command-line options for camera index and the pinch-distance range
+- Migrating from MediaPipe's legacy `mp.solutions` API to the Tasks API
+- A mute toggle gesture
 
 ## Ground rules
 
