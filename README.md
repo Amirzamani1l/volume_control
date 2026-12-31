@@ -83,3 +83,7 @@ A Linux/macOS volume backend and a quit key would be great first additions.
 
 If this project helped you learn gesture recognition, a ⭐ on the repo helps
 other people find it.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
