@@ -30,8 +30,8 @@ third-party dependencies, so its tests run on any OS, no webcam needed:
 python -m unittest discover -s tests -v
 ```
 
-CI runs these tests on Python 3.10–3.12 for every pull request. If you
-change mapping behaviour, add or update a test.
+Please run them before opening a pull request. If you change mapping
+behaviour, add or update a test.
 
 ## Ideas that would help
 
