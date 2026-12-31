@@ -1,0 +1,27 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Paste the full error message if there is one.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, Python version (`python --version`), and webcam model if relevant.
+      placeholder: "Windows 11, Python 3.11, built-in laptop camera"
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: How did you install and run it?
+      description: The exact commands you ran.
+      placeholder: |
+        pip install -r requirements.txt
+        python volume_control.py
